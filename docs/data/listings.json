@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-10T10:28:15-03:00",
+  "updated_at": "2026-12-01T08:16:53-03:00",
   "uf_clp_rate": 41279.51,
   "uf_rate_updated_at": "2026-11-06T03:00:00.000Z",
   "listings": [
@@ -738,7 +738,7 @@
       "id": "departamento-en-arriendo-en-quillota-3d-1b-con-balcon-y-esta-27039e",
       "title": "Departamento en arriendo en Quillota — 3D/1B Con balcón y estacionamiento",
       "description": "Departamento en arriendo en la comuna de Quillota, pensado para quienes buscan comodidad y funcionalidad en su día a día. Al ingresar, el pasillo conecta de manera ordenada los distintos espacios de la vivienda, favoreciendo la privacidad entre las áreas sociales y las zonas de descanso. El living es el corazón del hogar, un espacio cómodo para recibir visitas, compartir en familia o simplemente descansar después de la jornada. La cocina permite preparar las comidas con practicidad y forma parte de la rutina diaria del hogar. Los dormitorios ofrecen espacio adecuado para el descanso, y el baño completa la distribución de manera práctica. El balcón suma un rincón para tomar aire y disfrutar de una pausa en casa, mientras que el lavadero resuelve las labores domésticas sin invadir los demás espacios. La propiedad cuenta además con estacionamiento, un beneficio valioso para quien se desplaza en vehículo. Una alternativa interesante para familias o personas que desean instalarse en Quillota con una distribución práctica y espacios bien aprovechados.",
-      "price": 450000.0,
+      "price": 460000.0,
       "currency": "CLP",
       "type": "departamento",
       "operation": "arriendo",
@@ -893,7 +893,7 @@
       },
       "commune": "Quillota",
       "region": "valparaiso",
-      "updated_at": "2026-11-06T22:30:00-03:00",
+      "updated_at": "2026-12-01T08:16:53-03:00",
       "common_expenses_included": true,
       "offer": {
         "price": 430000.0,
